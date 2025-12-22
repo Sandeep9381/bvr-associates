@@ -11,29 +11,39 @@
 <body>
 
   <!-- Header -->
-  <header>
+  <header id="navbar" class="navbar">
     <div class="container nav">
       <div class="brand">
         <div class="logo"><img src="images/bvr_img.jpeg"></div>
         <div>
           <div class="brand-title">BVR Associates</div>
-          <div style="font-size:12px;color:var(--muted)">Trusted · Confidential · Fast</div>
+          <div style="font-size:12px;color:var(--muted); font-size: 7px;">Trusted · Confidential · Fast</div>
         </div>
       </div>
 
       <nav>
-        <ul>
+        <ul id="navList">
+            <div class="mobile-header" id="menuRemove">
+    <i class="fa-solid fa-xmark" id="menuClose"></i>
+  </div>
           <li><a href="#services">Services</a></li>
           <li><a href="#aboutus">About Us</a></li>
           <li><a href="#process">How We Work</a></li>
           <li><a href="#whychooseus">Why Choose Us</a></li>
-          <li><a href="#contact" class="cta" style="margin-left:10px" onclick="openWhatsApp()">WhatsApp Us</a></li>
+          <li>        <a class="cta ghost" href="https://wa.me/919333183331" target="_blank">WhatsApp Support</a></li>
+         
         </ul>
+
+   
+      <div class="menu-toggle" id="menuToggle">
+    <i class="fa-solid fa-bars"></i>
+  </div>
       </nav>
     </div>
+   
   </header>
 
-  <section class="hero-slider">
+  <section class="hero-slider" style="position: relative;">
 
 <div class="slide active" style="background-image:url('https://rstheme.com/products/wordpress/solvency/wp-content/uploads/2022/02/slider_10.jpg');">
     <div class="hero-content">
@@ -63,8 +73,6 @@
       <button>Get Started</button>
     </div>
   </div>
-
-
 </section>
 
   <!-- HERO -->
@@ -77,7 +85,7 @@
 
         <div class="hero-actions">
           <a class="cta" href="#contact" onclick="openWhatsApp();return false;">Free Credit Check</a>
-          <a class="cta ghost" href="https://wa.me/918919920325" target="_blank">WhatsApp Support</a>
+          <a class="cta ghost" href="https://wa.me/919333183331" target="_blank">WhatsApp Support</a>
         </div>
 
         <div class="stat-row">
@@ -335,16 +343,17 @@
       <div class="footer-logo">
         <i><img src="images/bvr_img.jpeg"></i> BVR Associates
       </div>
-      <p>Lorem ipsum dolor sit amet of the consect adding eli seddo work eiusmod temp orings</p>
+      <p>We help individuals restore and strengthen their credit by identifying issues,
+        resolving errors, and guiding them toward better financial stability.</p>
      
     </div>
 
     <div>
       <h4>CONTACT INFO</h4>
       <ul>
-        <li><i class="fa-solid fa-location-dot"></i>503 Old Buffalo Street<br>#205 New York-3087</li>
-        <li><i class="fa-solid fa-phone"></i><a href="tel:+11234567886">(+1) 123-456-7886</a></li>
-        <li><i class="fa-solid fa-envelope"></i><a href="mailto:infoname@gmail.com">infoname@gmail.com</a></li>
+        <li><i class="fa-solid fa-location-dot"></i>Kukatpally Hyderabad<br>500072</li>
+        <li><i class="fa-solid fa-phone"></i><a href="tel:9333183331">(+91) 9333183331</a></li>
+        <li><i class="fa-solid fa-envelope"></i><a href="mailto:infoname@gmail.com">bvr3331@gmail.com</a></li>
       </ul>
     </div>
 
@@ -367,7 +376,7 @@
 
   <div class="footer-bottom">
     <div class="footer-bottom-inner">
-      <p>Copyright © 2022 Solvency. Designed By RStheme</p>
+      <p>Copyright © 2022 BVR Associates</p>
       <div class="social-icons">
         <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
         <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
